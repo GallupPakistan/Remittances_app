@@ -247,7 +247,7 @@ def page_header(hero: bool = False, title: str = ""):
     inject_css()
     st.markdown(
         '<div class="topbar"><b>PKREM &lt;GO&gt;</b><span>Gallup Pakistan Digital Analytics</span>'
-        '<span>Source: State Bank of Pakistan</span><span class="r">US$ million · Jul 1972 – Sep 2026</span></div>'
+        '<span>Source: State Bank of Pakistan</span><span class="r">US$ million · Jul 1972 – Oct 2026</span></div>'
         '<div class="brand"><div class="mk"><span class="g1">GALLUP PAKISTAN</span><span class="g2">Digital Analytics</span></div>'
         '<span class="tag">Data journalism · Economy</span></div>',
         unsafe_allow_html=True)
@@ -255,7 +255,7 @@ def page_header(hero: bool = False, title: str = ""):
         st.markdown(
             '<span class="sticker">COUNTRY &amp; REGION MONITOR</span>'
             '<div class="hero"><h1>Pakistan Workers’ Remittances – Country and Regional Monitor</h1>'
-            '<p>Remittances received from July 1972 to September 2026, from the State Bank of Pakistan’s country-wise series. '
+            '<p>Remittances received from July 1972 to October 2026, from the State Bank of Pakistan’s country-wise series. '
             'Filter by region or country, pick a fiscal year, and see each country’s share of its region.</p></div>',
             unsafe_allow_html=True)
     elif title:

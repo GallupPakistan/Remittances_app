@@ -1,6 +1,6 @@
 # Pakistan Workers' Remittances – Country & Regional Monitor (Streamlit)
 
-Streamlit rebuild of the Gallup Pakistan HTML dashboard (State Bank of Pakistan data, Jul 1972 – Sep 2026).
+Streamlit rebuild of the Gallup Pakistan HTML dashboard (State Bank of Pakistan data, Jul 1972 – Oct 2026).
 
 ## Run
 ```bash
