@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+from datetime import date
 from functools import lru_cache
 from pathlib import Path
 
@@ -38,6 +39,9 @@ FY0 = D["fys"][0]
 NFY = len(D["fys"])
 NM = len(D["months"])
 MONTHS = D["months"]
+_END = date.fromisoformat(MONTHS[-1] + "-01")
+END_SHORT = f"{_END:%b %Y}"   # e.g. Nov 2026
+END_LONG = f"{_END:%B %Y}"    # e.g. November 2026
 PARTIAL = {int(k): v for k, v in D["partial"].items()}
 FULL = [y for y in D["fys"] if y not in PARTIAL]
 LASTFULL = FULL[-1]
